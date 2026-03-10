@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Skill Gap Analyzer</title>
+</head>
+
+<body>
+
+<h2>Upload Resume</h2>
+
+<form action="/analyze" method="POST" enctype="multipart/form-data">
+
+<label>Upload Resume:</label>
+<input type="file" name="resume">
+
+<br><br>
+
+<label>Paste Job Description:</label>
+<br>
+<textarea name="jd" rows="10" cols="50"></textarea>
+
+<br><br>
+
+<button type="submit">Analyze</button>
+
+</form>
+
+</body>
+</html>
